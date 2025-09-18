@@ -1,0 +1,3 @@
+com\example\todo\model\Task.class
+com\example\todo\model\Priority.class
+com\example\todo\service\ToDoService.class
